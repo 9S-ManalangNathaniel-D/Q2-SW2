@@ -1,0 +1,19 @@
+body{
+    background-image: url("DSC06616.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.hero-text {
+    color: white;
+    background-color: aliceblue;
+    color: black;
+}
+.parent {
+    margin-top: 200px;
+    margin-left: 200px;
+    display: flex;
+    align-items: center;
+}
